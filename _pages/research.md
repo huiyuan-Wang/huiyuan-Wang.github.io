@@ -5,15 +5,23 @@ permalink: /research/
 author_profile: true
 ---
 
-<div class="research-page">
+<link rel="stylesheet" href="{{ '/assets/css/research-motion.css' | relative_url }}">
+
+<div class="research-page" id="research-motion-page">
+  <div class="research-motion-toolbar"><button type="button" id="classic-play" aria-pressed="false">Pause animations</button></div>
   <div class="research-topic-grid">
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="imperfect-evidence">
-          <span class="research-topic__icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M10 12v24M38 12v24M10 16h4M10 32h4M34 16h4M34 32h4M16 24h16"></path><circle cx="24" cy="24" r="5"></circle><path d="M24 19v10M19 24h10"></path></svg></span>
           <span class="research-topic__copy"><span class="research-topic__index">01</span><span class="research-topic__title">Reliable Inference from Imperfect Evidence</span><span class="research-topic__tagline">Causal inference, real-world evidence, and surrogate-powered inference</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
+      <span class="research-motion">
+      <span class="classic-example">Negative-control calibration</span>
+      <canvas id="classic-control" role="img" aria-label="Under parallel trends and no anticipation, the baseline gap identifies a downward adjustment of the control trajectory. The observed control curve remains fixed. A copy of its post-intervention segment shifts downward by the baseline gap, giving the untreated counterfactual for the treated group. The remaining difference from the observed treated outcome is the treatment effect."></canvas>
+      <span class="classic-legend"><span><i class="legend-control"></i>Observed control</span><span><i class="legend-treated"></i>Observed treated</span><span><i class="legend-counterfactual"></i>Untreated counterfactual</span></span>
+      <span class="classic-caption" id="classic-note-1">Calibration under parallel trends and no anticipation.</span>
+          </span>
       </summary>
       <section class="research-area" aria-labelledby="imperfect-evidence-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -53,10 +61,15 @@ author_profile: true
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="collaborative-inference">
-          <span class="research-topic__icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><circle cx="9" cy="13" r="4"></circle><circle cx="9" cy="35" r="4"></circle><circle cx="39" cy="13" r="4"></circle><circle cx="39" cy="35" r="4"></circle><rect x="20" y="20" width="8" height="8" rx="2"></rect><path d="M13 15l7 6M13 33l7-6M35 15l-7 6M35 33l-7-6"></path></svg></span>
           <span class="research-topic__copy"><span class="research-topic__index">02</span><span class="research-topic__title">Collaborative Inference without Data Pooling</span><span class="research-topic__tagline">Distributed inference, heterogeneous populations, and reusable statistical summaries</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
+      <span class="research-motion">
+      <span class="classic-example">Sufficient statistics</span>
+      <canvas id="classic-sufficient" role="img" aria-label="Three sites retain independent Bernoulli observations with a common success probability: 3 successes in 8 trials, 7 in 10, and 8 in 12. Only success counts and sample sizes are transmitted. The summary-based joint likelihood equals the pooled-data likelihood, with 18 successes in 30 trials."></canvas>
+      <span class="classic-legend"><span><i class="legend-local"></i>Local</span><span><i class="legend-treated"></i>Summary-based</span><span><i class="legend-control"></i>Pooled data</span></span>
+      <span class="classic-caption">Independent Bernoulli trials with a common success probability.</span>
+          </span>
       </summary>
       <section class="research-area" aria-labelledby="collaborative-inference-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -92,10 +105,15 @@ author_profile: true
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="adaptive-verifiable-ai">
-          <span class="research-topic__icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M24 6l14 6v10c0 9-5.8 16-14 20-8.2-4-14-11-14-20V12z"></path><path d="M17 24l5 5 10-11"></path><circle cx="17" cy="24" r="1.5"></circle><circle cx="22" cy="29" r="1.5"></circle><circle cx="32" cy="18" r="1.5"></circle></svg></span>
           <span class="research-topic__copy"><span class="research-topic__index">03</span><span class="research-topic__title">Statistical Foundations for Adaptive and Verifiable AI</span><span class="research-topic__tagline">Generalization, knowledge retention, and statistical content provenance</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
+      <span class="research-motion">
+      <span class="classic-example">Double descent</span>
+      <canvas id="classic-descent" role="img" aria-label="Schematic training and test risk as model capacity increases. Training risk reaches zero at the interpolation threshold. Test risk first decreases, rises near the threshold, and decreases again in the overparameterized regime."></canvas>
+      <span class="classic-legend"><span><i class="legend-control"></i>Training risk</span><span><i class="legend-treated"></i>Test risk</span></span>
+      <span class="classic-caption" id="classic-note-3">Test risk can decrease beyond the interpolation threshold.</span>
+          </span>
       </summary>
       <section class="research-area" aria-labelledby="adaptive-verifiable-ai-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -131,10 +149,15 @@ author_profile: true
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="structure-dynamics">
-          <span class="research-topic__icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><circle cx="12" cy="16" r="3"></circle><circle cx="35" cy="12" r="3"></circle><circle cx="38" cy="34" r="3"></circle><circle cx="16" cy="38" r="3"></circle><path d="M15 15l17-2 5 18-18 6-6-18zM18 27c3-6 10-8 16-4"></path><path d="M30 19l5 4-5 3"></path></svg></span>
           <span class="research-topic__copy"><span class="research-topic__index">04</span><span class="research-topic__title">Learning Structure and Dynamics from Complex Data</span><span class="research-topic__tagline">Constrained geometry, dynamic graphs, and scientific machine learning</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
+      <span class="research-motion">
+      <span class="classic-example">Swiss roll: intrinsic geometry</span>
+      <canvas id="classic-roll" role="img" aria-label="Two points on a two-dimensional Swiss roll embedded in three dimensions are close in Euclidean distance but far apart along the surface. Isometric unfolding preserves geodesic distance. The moving marker traces a geodesic, not a physical dynamical trajectory."></canvas>
+      <span class="classic-legend"><span><i class="legend-control"></i>Euclidean distance</span><span><i class="legend-treated"></i>Geodesic distance</span></span>
+      <span class="classic-caption" id="classic-note-4">Close in ambient space, distant along the surface.</span>
+          </span>
       </summary>
       <section class="research-area" aria-labelledby="structure-dynamics-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -164,8 +187,10 @@ author_profile: true
     </details>
   </div>
 
+  <span class="classic-swatch" data-color="ink"></span><span class="classic-swatch" data-color="muted"></span><span class="classic-swatch" data-color="edge"></span><span class="classic-swatch" data-color="accent"></span><span class="classic-swatch" data-color="counterfactual"></span><span class="classic-swatch" data-color="surface"></span>
 </div>
 
+<script src="{{ '/assets/js/research-motion.js' | relative_url }}" defer></script>
 <script>
 (function () {
   var grid = document.querySelector('.research-topic-grid');
