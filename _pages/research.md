@@ -5,23 +5,18 @@ permalink: /research/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/research-motion.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/research-motion.css' | relative_url }}?v=fe73bae945">
+<script src="{{ '/assets/js/research-motion.js' | relative_url }}?v=c6ddd8590f" defer></script>
 
-<div class="research-page" id="research-motion-page">
-  <div class="research-motion-toolbar"><button type="button" id="classic-play" aria-pressed="false">Pause animations</button></div>
+<div class="research-page" id="research-atlas">
   <div class="research-topic-grid">
+    <div class="research-entry">
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="imperfect-evidence">
           <span class="research-topic__copy"><span class="research-topic__index">01</span><span class="research-topic__title">Reliable Inference from Imperfect Evidence</span><span class="research-topic__tagline">Causal inference, real-world evidence, and surrogate-powered inference</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
-      <span class="research-motion">
-      <span class="classic-example">Negative-control calibration</span>
-      <canvas id="classic-control" role="img" aria-label="Under parallel trends and no anticipation, the baseline gap identifies a downward adjustment of the control trajectory. The observed control curve remains fixed. A copy of its post-intervention segment shifts downward by the baseline gap, giving the untreated counterfactual for the treated group. The remaining difference from the observed treated outcome is the treatment effect."></canvas>
-      <span class="classic-legend"><span><i class="legend-control"></i>Observed control</span><span><i class="legend-treated"></i>Observed treated</span><span><i class="legend-counterfactual"></i>Untreated counterfactual</span></span>
-      <span class="classic-caption" id="classic-note-1">Calibration under parallel trends and no anticipation.</span>
-          </span>
       </summary>
       <section class="research-area" aria-labelledby="imperfect-evidence-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -57,19 +52,19 @@ author_profile: true
     </ul>
       </section>
     </details>
+      <div class="research-figure">
+        <canvas role="img" id="illustration-1" aria-label="Under parallel trends and no anticipation, shifting the control trajectory down by the pre-intervention gap g gives the untreated counterfactual for the treated group. The treatment effect is the observed treated outcome minus this counterfactual."></canvas>
+        <button class="figure-play" type="button" aria-controls="illustration-1" aria-label="Play animation. Negative-control calibration"><span class="play-symbol" aria-hidden="true"></span>Negative-control calibration</button>
+      </div>
+    </div>
 
+    <div class="research-entry">
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="collaborative-inference">
           <span class="research-topic__copy"><span class="research-topic__index">02</span><span class="research-topic__title">Collaborative Inference without Data Pooling</span><span class="research-topic__tagline">Distributed inference, heterogeneous populations, and reusable statistical summaries</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
-      <span class="research-motion">
-      <span class="classic-example">Sufficient statistics</span>
-      <canvas id="classic-sufficient" role="img" aria-label="Three sites retain independent Bernoulli observations with a common success probability: 3 successes in 8 trials, 7 in 10, and 8 in 12. Only success counts and sample sizes are transmitted. The summary-based joint likelihood equals the pooled-data likelihood, with 18 successes in 30 trials."></canvas>
-      <span class="classic-legend"><span><i class="legend-local"></i>Local</span><span><i class="legend-treated"></i>Summary-based</span><span><i class="legend-control"></i>Pooled data</span></span>
-      <span class="classic-caption">Independent Bernoulli trials with a common success probability.</span>
-          </span>
       </summary>
       <section class="research-area" aria-labelledby="collaborative-inference-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -101,19 +96,19 @@ author_profile: true
     </ul>
       </section>
     </details>
+      <div class="research-figure">
+        <canvas role="img" id="illustration-2" aria-label="For independent Bernoulli trials with common success probability p, the three sites send only success counts and sample sizes. The combined counts yield the same likelihood as the pooled data, with 18 successes in 30 trials."></canvas>
+        <button class="figure-play" type="button" aria-controls="illustration-2" aria-label="Play animation. Sufficient statistics"><span class="play-symbol" aria-hidden="true"></span>Sufficient statistics</button>
+      </div>
+    </div>
 
+    <div class="research-entry">
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="adaptive-verifiable-ai">
           <span class="research-topic__copy"><span class="research-topic__index">03</span><span class="research-topic__title">Statistical Foundations for Adaptive and Verifiable AI</span><span class="research-topic__tagline">Generalization, knowledge retention, and statistical content provenance</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
-      <span class="research-motion">
-      <span class="classic-example">Double descent</span>
-      <canvas id="classic-descent" role="img" aria-label="Schematic training and test risk as model capacity increases. Training risk reaches zero at the interpolation threshold. Test risk first decreases, rises near the threshold, and decreases again in the overparameterized regime."></canvas>
-      <span class="classic-legend"><span><i class="legend-control"></i>Training risk</span><span><i class="legend-treated"></i>Test risk</span></span>
-      <span class="classic-caption" id="classic-note-3">Test risk can decrease beyond the interpolation threshold.</span>
-          </span>
       </summary>
       <section class="research-area" aria-labelledby="adaptive-verifiable-ai-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -145,19 +140,19 @@ author_profile: true
     </ul>
       </section>
     </details>
+      <div class="research-figure">
+        <canvas role="img" id="illustration-3" aria-label="Training error reaches zero at the interpolation threshold. Test error first falls, peaks near the threshold, then falls again as model capacity increases."></canvas>
+        <button class="figure-play" type="button" aria-controls="illustration-3" aria-label="Play animation. Double descent"><span class="play-symbol" aria-hidden="true"></span>Double descent</button>
+      </div>
+    </div>
 
+    <div class="research-entry">
     <details class="research-topic" name="research-topics">
       <summary class="research-topic__summary">
         <h2 id="structure-dynamics">
           <span class="research-topic__copy"><span class="research-topic__index">04</span><span class="research-topic__title">Learning Structure and Dynamics from Complex Data</span><span class="research-topic__tagline">Constrained geometry, dynamic graphs, and scientific machine learning</span></span>
           <span class="research-topic__toggle" aria-hidden="true"></span>
         </h2>
-      <span class="research-motion">
-      <span class="classic-example">Swiss roll: intrinsic geometry</span>
-      <canvas id="classic-roll" role="img" aria-label="Two points on a two-dimensional Swiss roll embedded in three dimensions are close in Euclidean distance but far apart along the surface. Isometric unfolding preserves geodesic distance. The moving marker traces a geodesic, not a physical dynamical trajectory."></canvas>
-      <span class="classic-legend"><span><i class="legend-control"></i>Euclidean distance</span><span><i class="legend-treated"></i>Geodesic distance</span></span>
-      <span class="classic-caption" id="classic-note-4">Close in ambient space, distant along the surface.</span>
-          </span>
       </summary>
       <section class="research-area" aria-labelledby="structure-dynamics-detail">
     <button class="research-topic__back" type="button"><span aria-hidden="true">&larr;</span> Back to research areas</button>
@@ -185,12 +180,15 @@ author_profile: true
     </ul>
       </section>
     </details>
+      <div class="research-figure">
+        <canvas role="img" id="illustration-4" aria-label="The dashed chord joins A and B in three dimensions. The longer path on the surface is a geodesic. Unfolding the surface preserves its length."></canvas>
+        <button class="figure-play" type="button" aria-controls="illustration-4" aria-label="Play animation. Geodesics on a Swiss roll"><span class="play-symbol" aria-hidden="true"></span>Geodesics on a Swiss roll</button>
+      </div>
+    </div>
   </div>
 
-  <span class="classic-swatch" data-color="ink"></span><span class="classic-swatch" data-color="muted"></span><span class="classic-swatch" data-color="edge"></span><span class="classic-swatch" data-color="accent"></span><span class="classic-swatch" data-color="counterfactual"></span><span class="classic-swatch" data-color="surface"></span>
 </div>
 
-<script src="{{ '/assets/js/research-motion.js' | relative_url }}" defer></script>
 <script>
 (function () {
   var grid = document.querySelector('.research-topic-grid');
